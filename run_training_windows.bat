@@ -1,0 +1,1 @@
+@echo off\ncd /d %~dp0\npy src\\train_model.py\npause\n
